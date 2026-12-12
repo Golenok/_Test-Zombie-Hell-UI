@@ -1,0 +1,19 @@
+{
+    "stringPrefs": [
+        {
+            "key": "SelectModuleToggle_YG2",
+            "value": "PluginYG2;Authorization;BannerAdv;InterstitialAdv;Leaderboards;Localization;Storage;RewardedAdv;Review;RedefinePlayerPrefs;PlayerStats;Payments"
+        }
+    ],
+    "intPrefs": [
+        {
+            "key": "FirstStartup_YG2",
+            "value": 2
+        },
+        {
+            "key": "NotificationUpdate_YG2",
+            "value": 1
+        }
+    ],
+    "floatPrefs": []
+}
