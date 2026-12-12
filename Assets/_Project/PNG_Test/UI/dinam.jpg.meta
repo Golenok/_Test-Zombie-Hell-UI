@@ -129,12 +129,12 @@ TextureImporter:
       name: dinam_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1774
-        height: 887
+        x: 64
+        y: 133
+        width: 465
+        height: 586
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -147,11 +147,55 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: dinam_1
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 104
+        width: 708
+        height: 664
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7256c2370c62db54f8130cf0317a341f
+      internalID: 620424611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: dinam_2
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 139
+        width: 496
+        height: 644
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddcab29c8c37a9d4ba76777c5ce0c627
+      internalID: 792373595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 67d85d76bba2ab9409eb4f3eba9440ab
     internalID: 0
     vertices: []
     indices: 
@@ -162,6 +206,8 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       dinam_0: -7652217714986902510
+      dinam_1: 620424611
+      dinam_2: 792373595
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
