@@ -1,10 +1,11 @@
 fileFormatVersion: 2
-guid: 69c99a9effc2bb34a9ce8bdd3a2f7f25
+guid: 6ed1097d01efb8948a111d2002e409bb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3612965762965708663
-    second: "\u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u043D\u043E\u0435_0"
+      213: 2780433548427873604
+    second: "\u0418\u0433\u0440\u043E\u0432\u0430\u044F \u0440\u0430\u043C\u043A\u0430
+      \u0441 \u0447\u0435\u0440\u0435\u043F\u043E\u043C \u0438 \u0448\u0435\u0432\u0440\u043E\u043D\u0430\u043C\u0438_0"
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,30 +110,18 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "\u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u043D\u043E\u0435_0"
+      name: "\u0418\u0433\u0440\u043E\u0432\u0430\u044F \u0440\u0430\u043C\u043A\u0430
+        \u0441 \u0447\u0435\u0440\u0435\u043F\u043E\u043C \u0438 \u0448\u0435\u0432\u0440\u043E\u043D\u0430\u043C\u0438_0"
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 735
-        height: 671
+        x: 34
+        y: 17
+        width: 1207
+        height: 1228
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 77f18371835d32230800000000000000
-      internalID: 3612965762965708663
+      spriteID: 44d4f97b495169620800000000000000
+      internalID: 2780433548427873604
       vertices: []
       indices: 
       edges: []
@@ -161,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "\u0437\u0430\u0433\u0440\u0443\u0436\u0435\u043D\u043D\u043E\u0435_0": 3612965762965708663
+      "\u0418\u0433\u0440\u043E\u0432\u0430\u044F \u0440\u0430\u043C\u043A\u0430 \u0441 \u0447\u0435\u0440\u0435\u043F\u043E\u043C \u0438 \u0448\u0435\u0432\u0440\u043E\u043D\u0430\u043C\u0438_0": 2780433548427873604
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
