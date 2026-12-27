@@ -13,7 +13,10 @@ Material:
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - OUTLINE_ON
+<<<<<<< HEAD
   - UNDERLAY_ON
+=======
+>>>>>>> 81c7a4243469d429792e610955f15fe9e268157f
   m_InvalidKeywords: []
   m_LightmapFlags: 1
   m_EnableInstancingVariants: 0
@@ -33,12 +36,16 @@ Material:
     m_Floats:
     - _ColorMask: 15
     - _CullMode: 0
+<<<<<<< HEAD
     - _FaceDilate: 0.4
+=======
+    - _FaceDilate: 0
+>>>>>>> 81c7a4243469d429792e610955f15fe9e268157f
     - _GradientScale: 10
     - _MaskSoftnessX: 0
     - _MaskSoftnessY: 0
     - _OutlineSoftness: 0
-    - _OutlineWidth: 0
+    - _OutlineWidth: 0.291
     - _PerspectiveFilter: 0.875
     - _ScaleRatioA: 0.9
     - _ScaleRatioB: 1
